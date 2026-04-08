@@ -1,0 +1,90 @@
+body{
+    margin: 0;
+    padding-top: 200px;
+    text-align: center;
+    background: linear-gradient(#8e51f0, #e3b6f1);
+}
+
+.profile{
+    border-radius: 50%; 
+}
+
+#welcome{
+    bottom: 0;
+    display: table;
+    width: 100%;
+    height: 100%;
+}
+
+h1 {
+    font-size: 40px;
+    font-family: sans-serif;
+    font-weight: 300;
+}
+
+#name {
+    font-size: 50xp;
+    font-family: "Garamond Cormorant", serif;
+}
+
+h2 {
+    font-size: 30xp;
+    font-weight: 300;
+    font-family: monospace;
+}
+
+#bio {
+    font-family: "Garamond Cormorant", serif;
+    padding: 50xp;
+}
+
+.line{
+    height: 6px;
+    background-color: #000;
+    width: 70px;
+    margin: 8px auto;
+}
+
+.parallax-inner{
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.menu{
+    list-style: none;
+    position: fixed;
+    top: 10px;
+    right: 30px;
+    z-index: 10;
+    cursor: pointer;
+}
+
+.links{
+    float: left;
+    padding-top: 5px;
+    padding-left: 9px;
+    padding-right: 9px;
+    padding-bottom: 5px;
+    font-family: fantasy;
+    font-size: 20px;
+}
+
+.garamond-cormorant-regular{
+    font-family: "Garamond Cormorant", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#vídeos{
+    font-family: "Garamond Cormorant", serif;
+    padding: 50xp;
+}
+
+a{
+    text-decoration: none;
+}
+
+#works{
+    padding: 40px 20px;
+    text-align: center;
+}
